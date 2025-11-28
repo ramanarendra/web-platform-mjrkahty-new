@@ -1,0 +1,183 @@
+<nav>
+  <a href="/" aria-current="page">Home</a>
+</nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Progress Page</title>
+   <link rel="stylesheet" href="style1.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+  <body>
+  <div class="chatbox-outercontainer-v3">
+    <div class="image-container-v3">
+      <img src="/images/cloud2.svg" alt="cloud" width="40" height="40" style="margin-top:5px;">
+      <img src="/images/circle-notification1.svg" alt="notifications" width="45" height="45" style="margin-top:5px;">
+      <img src="/images/man-icon.svg" alt="man-icon" width="55" height="55" style="border: 1px solid #FFFFFF;box-shadow: 0px 4px 4px 0px #00000040;border-radius: 50%;">
+    </div>
+   <div class="chatbox-maincontainer-v3" id="chatbox-main">
+     <div class="notifi-header-v3">
+        <button class="ntbackbtn-v3">
+         <img src="/images/white-cross.svg" alt="cross" width="12" height="12" style="margin-left: 8px;">
+        </button>
+        <span style="color: white;font-size: 19px;font-weight:400 ;"> Notifications</span>
+        <button class="delbtn-v3" id="del-icon">
+         <!-- <img src="/images/mage_filter-fill.svg" alt="mage-icon" width="20" height="20" style="margin-right: 8px;"> -->
+        </button>
+     </div>
+    <div class="notifisub-main-v3">
+      <div class="notifi-sub-outercontainer-v3" id="notify-outersub">
+      <div class="notifi-dayheader-v3 dynamic-date" id="notifi-dayheader" style="margin-top: 0px;">
+     </div>   
+     <div class="notifi-subcontainer-v3" id="notifi-sub" >
+      <!-- <div class="notifi-dayheader-v3" id="notifi-dayheader"> 
+     
+       </div>     -->
+      <div class="notifi-container-v3" >
+      <div class="notifi-card-v3  notifi-item" id="notifi-card">
+         <img src="/images/puzzle-icon.svg"  class="notifi-icon" alt="puzzle" width="40" height="40" style="margin-top: 14px;margin-left:14px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 25px;">Test Submission successful</span>
+         
+         </div>
+          <div class="notifi-link-v3 "  style="margin-right: 7px;" >Now</div>
+      </div>
+   
+      </div> 
+     <div class="notifi-container-v3">
+      <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/puzzle-icon.svg"  class="notifi-icon" alt="puzzle" width="40" height="40" style="margin-top: 14px;margin-left:14px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 25px;">Next Test: English in 30mins</span>
+          
+         </div>
+          <div class="notifi-link-v3 "  style="margin-right: 7px;" >Now</div>
+      </div>
+   
+      </div> 
+     <div class="notifi-container-v3">
+      <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/puzzle-icon.svg"  class="notifi-icon" alt="puzzle" width="40" height="40" style="margin-top: 14px;margin-left:14px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 17px;">English Assessment has been published by Teacher @2pm</span>
+          
+         </div>
+         <div class="time-container">
+           <div class="right-arrow-icon" style="flex-grow: .5;">
+            <img src="/images/arrow-right-bold.svg"  class="notifi-icon" alt="arrow-icon" width="20" height="20" style="margin-top:18px;margin-left: 16px;">
+           </div>
+           <div class="notifi-link-v3 "  style="margin-right: 7px; margin-top: 0px;" >
+            11:00am
+           </div>
+        </div>
+   
+      </div> 
+     </div> 
+     <div class="notifi-container-v3">
+      <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/lock-icon.svg"  class="notifi-icon" alt="lock" width="40" height="40" style="margin-top: 14px;margin-left:18px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 17px;margin-left: 4px;">Chapter “Hello Everyone” is now available for learning</span>
+          
+         </div>
+         <div class="time-container">
+           <div class="right-arrow-icon" style="flex-grow: .5;">
+            <img src="/images/arrow-right-bold.svg"  class="notifi-icon" alt="arrow-icon" width="20" height="20" style="margin-top:18px;margin-left:16px;">
+           </div>
+           <div class="notifi-link-v3 "  style="margin-right: 7px; margin-top: 0px;" >
+            11:00am
+           </div>
+        </div>
+   
+      </div> 
+     </div> 
+
+    </div>
+
+     </div>
+      <div class="notifi-sub-outercontainer-v3" id="notify-outersub">
+      <div class="notifi-dayheader-v3 dynamic-date" id="notifi-dayheader">
+     </div>   
+     <div class="notifi-subcontainer-v3" id="notifi-sub" >
+      <!-- <div class="notifi-dayheader-v3" id="notifi-dayheader"> 
+     
+       </div>     -->
+      <div class="notifi-container-v3">
+     <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/game-icons.svg"  class="notifi-icon" alt="game" width="40" height="40" style="margin-top: 14px;margin-left:14px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 25px;">Test Submission successful</span>
+         
+         </div>
+          <div class="notifi-link-v3 "  style="margin-right: 7px;" >Now</div>
+      </div>
+   
+      </div> 
+     <div class="notifi-container-v3">
+    <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/puzzle-icon.svg"  class="notifi-icon" alt="puzzle" width="40" height="40" style="margin-top: 14px;margin-left:14px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 25px;">Next Test: English in 30mins</span>
+          
+         </div>
+          <div class="notifi-link-v3 "  style="margin-right: 7px;" >Now</div>
+      </div>
+   
+      </div> 
+     <div class="notifi-container-v3">
+     <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/puzzle-icon.svg"  class="notifi-icon" alt="puzzle" width="40" height="40" style="margin-top: 14px;margin-left:14px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 17px;">English Assessment has been published by Teacher @2pm</span>
+          
+         </div>
+         <div class="time-container">
+           <div class="right-arrow-icon" style="flex-grow: .5;">
+            <img src="/images/arrow-right-bold.svg"  class="notifi-icon" alt="arrow-icon" width="20" height="20" style="margin-top:18px;margin-left: 16px;">
+           </div>
+           <div class="notifi-link-v3 "  style="margin-right: 7px; margin-top: 0px;" >
+            11:00am
+           </div>
+        </div>
+   
+      </div> 
+     </div> 
+     <div class="notifi-container-v3">
+      <div class="notifi-card-v3 notifi-card notifi-item">
+         <img src="/images/lock-icon.svg"   class="notifi-icon"alt="lock" width="40" height="40" style="margin-top: 14px;margin-left:18px;">
+         <div class="notifi-card-text-v3">
+          
+           <span style="font-weight: 500;font-size: 14px;margin-top: 17px;margin-left:4px;">Chapter “Hello Everyone” is now available for learning</span>
+          
+         </div>
+         <div class="time-container">
+           <div class="right-arrow-icon" style="flex-grow: .5;">
+            <img src="/images/arrow-right-bold.svg"  class="notifi-icon" alt="arrow-icon" width="20" height="20" style="margin-top:18px;margin-left:16px;">
+           </div>
+           <div class="notifi-link-v3 "  style="margin-right: 7px; margin-top: 0px;" >
+            11:00am
+           </div>
+        </div>
+   
+      </div> 
+     </div> 
+
+    </div>
+
+     </div>
+    </div> 
+  </div>
+
+
+
+ <script src="script10.js"></script>
+  </body>
+  </html>

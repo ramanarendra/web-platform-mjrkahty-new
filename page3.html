@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Chat UI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/emoji-picker-element@^1/index.js"
+    ></script>
+  </head>
+  <body style="background: white">
+    <nav>
+      <a href="/" aria-current="page">Home</a>
+    </nav>
+    <div class="chatbox-outercontainer-v3">
+      <div class="image-container-v3">
+        <img
+          src="/images/cloud.svg"
+          alt="cloud"
+          width="45"
+          height="45"
+          style="border: 1px solid #ffffff; margin-top: 5px"
+        />
+        <img
+          src="/images/circle-notifications.svg"
+          alt="notifications"
+          width="45"
+          height="45"
+          style="border: 1px solid #ffffff; margin-top: 5px"
+        />
+        <img
+          src="/images/man-icon.svg"
+          alt="man-icon"
+          width="55"
+          height="55"
+          style="
+            border: 1px solid #ffffff;
+            box-shadow: 0px 4px 4px 0px #00000040;
+            border-radius: 50%;
+          "
+        />
+      </div>
+      <div
+        class="chatbox-v3"
+        style="background: white; width: 355px; height: 730px"
+      >
+        <div class="chatbox-messages-container1-v3">
+          <div class="chatbox-card1-v3">
+            <div class="back-btn-container-v3">
+              <button class="backbtn1-v3">
+                <img
+                  src="/images/blue-backarrow.svg"
+                  alt="blue-backarrow"
+                  width="22"
+                  height="22"
+                />
+              </button>
+              <img
+                src="/images/users-icon.svg"
+                alt="users"
+                width="55"
+                height="55"
+                style="margin-top: 3px"
+              />
+            </div>
+            <div class="chatbox-card-text-v3" style="flex-grow: 0.5">
+              <a
+                href="#"
+                class="card-link-v3"
+                style="
+                  font-size: 18px;
+                  margin-left: 0px;
+                  color: black;
+                  margin-top: 12px;
+                  font-weight: 600;
+                "
+                >Class 1,2,3,4,5</a
+              >
+              <span style="font-weight: 300; font-size: 16px; margin-top: 4px"
+                >Section All</span
+              >
+              <!-- <span class="chatbox-card-data-v3" >Online</span> -->
+            </div>
+            <a
+              href="#"
+              class="card-link-v3"
+              id="card-dots"
+              style="margin-top: 25px"
+            >
+              <img
+                src="/images/yellow-star.svg"
+                alt="star"
+                width="20"
+                height="20"
+              />
+            </a>
+            <!-- <div class="dropdown-menu-v3" id="dropdownMenu">
+             <a href="#" id="importantMsg">⭐ Important Messages</a>
+             <a href="#" id="deleteMsg">🗑️ Delete Messages</a>
+           </div> -->
+          </div>
+          <div
+            class="chatbox-subcontainer1-v3"
+            style="height: 700px; width: 345px"
+          >
+            <div
+              class="chat-messages-v3"
+              id="chatMessages"
+              style="max-height: 435px"
+            >
+              <div class="message-header-v3" style="padding-top: 0px">
+                <p id="date"></p>
+                <!-- YESTERDAY, Decemeber 16 2025 -->
+              </div>
+              <!-- <img src="/images/yellow-star.svg" alt="star" width="21" height="21" style="margin-top:68px;margin-left:10px;"> -->
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-input-container-v3">
+          <div class="attachment-preview-v3" id="attachmentPreview"></div>
+          <div class="chat-heading-v3">
+            <input
+              type="text"
+              id="headerMessage"
+              placeholder="Provide heading...."
+              style="
+                border: 1px solid #a0a0a0;
+                font-weight: 500;
+                font-style: bold;
+                background: #dcdcdc;
+                height: 0px;
+                border-radius: 5px;
+              "
+            />
+            <!-- <img src="/images/emoji-circle.svg" alt="emoji" width="32" height="32" > -->
+            <img
+              id="emojiBtn"
+              src="/images/emoji-circle.svg"
+              alt="emoji"
+              width="32"
+              height="32"
+            />
+
+            <!-- ✅ Hidden emoji picker initially -->
+            <emoji-picker
+              id="emojiPicker"
+              style="
+                display: none;
+                position: absolute;
+                top: 564px;
+                left: 376px;
+                z-index: 999;
+              "
+            ></emoji-picker>
+          </div>
+          <div class="chat-input-v3">
+            <input
+              type="text"
+              id="chatInput"
+              placeholder="Type a message..."
+              style="
+                border: 1px solid #a0a0a0;
+                background: #dcdcdc;
+                border-radius: 5px;
+              "
+            />
+            <div class="btn-container-v3">
+              <button class="tooltip" id="eva-attach-btn-v3">
+                <span class="tooltiptext">Attach Files</span>
+                <img
+                  src="/images/eva_attach-outline.svg"
+                  alt="attach-btn"
+                  width="34"
+                  height="34"
+                />
+              </button>
+              <button class="tooltip" id="sendBtn">
+                <span class="tooltiptext">Send Messages</span>
+                <img
+                  src="/images/backarrow1.svg"
+                  alt="send"
+                  width="42"
+                  height="42"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="attachment-preview" id="attachmentPreview"></div> -->
+      </div>
+    </div>
+    <!-- </div> -->
+    <script src="script5.js"></script>
+  </body>
+</html>
